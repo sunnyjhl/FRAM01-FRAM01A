@@ -1,0 +1,9 @@
+bom: hw/sch_pcb/FRAM01.kicad_pcb
+color: white
+eda:
+  pcb: hw/sch_pcb/FRAM01.kicad_pcb
+  type: kicad
+gerbers: hw/cam_profi/
+site: https://github.com/mlab-modules/FRAM01
+summary: 8 Mbit FRAM (CY15B108QN) fast data write, low power consumption, and high
+  radiation resistance data storage
